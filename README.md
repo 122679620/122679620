@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Chris 👋
 
-<!--
-**122679620/122679620** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I'm Chris. My GitHub username is 122679620. This is my first repository.
 
-Here are some ideas to get you started:
+你好，我是 Chris，这是我的第一个仓库。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I'm just getting started on GitHub and building my first projects here.
+
+## What I'm learning
+
+I'm learning how to use GitHub — creating repositories, writing README files, and sharing my work step by step.
